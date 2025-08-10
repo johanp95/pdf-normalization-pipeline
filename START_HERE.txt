@@ -1,0 +1,77 @@
+============================================================
+WELCOME TO PDF NORMALIZATION PIPELINE
+============================================================
+
+This tool normalizes PDF books for text extraction and citation.
+Specifically designed for "The Gutenberg Galaxy" by Marshall McLuhan.
+
+============================================================
+WINDOWS USERS - QUICK START:
+============================================================
+
+1. Double-click: SETUP_AND_RUN.bat
+
+   This will:
+   - Check Python installation
+   - Install all dependencies
+   - Guide you through any missing software
+   - Run the pipeline
+
+2. If you see any errors, the script will tell you exactly
+   what to install and where to get it.
+
+============================================================
+WHAT YOU NEED:
+============================================================
+
+1. Python 3.8 or higher
+   - Download: https://www.python.org/downloads/
+   - IMPORTANT: Check "Add Python to PATH" during install
+
+2. Your PDF file
+   - Copy it to: input\original.pdf
+
+3. (Optional but recommended) Tesseract OCR
+   - For extracting text from scanned pages
+   - The setup script will provide download link
+
+4. (Optional) Poppler
+   - For PDF to image conversion
+   - The setup script will provide download link
+
+============================================================
+MANUAL SETUP (if automatic setup fails):
+============================================================
+
+1. Install Python from python.org
+2. Open Command Prompt in this folder
+3. Run these commands:
+   
+   python -m venv venv
+   venv\Scripts\activate
+   pip install -r requirements_windows.txt
+   python setup_windows.py
+
+4. Copy your PDF to: input\original.pdf
+5. Run: python run_pipeline.py --sample
+
+============================================================
+MAC/LINUX USERS:
+============================================================
+
+Run these commands:
+
+   python3 -m venv venv
+   source venv/bin/activate
+   pip install -r requirements.txt
+   python run_pipeline.py --sample
+
+============================================================
+NEED HELP?
+============================================================
+
+- Read README.md for detailed documentation
+- Read README_WINDOWS.md for Windows-specific help
+- Check PDF_NORMALIZATION_PLAN.md for technical details
+
+============================================================
